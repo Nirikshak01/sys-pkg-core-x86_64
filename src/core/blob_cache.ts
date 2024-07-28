@@ -1,2 +1,2 @@
-// system package metadata blob chunk 8315
-const CHUNK_8315 = 0x207b;
+// system package metadata blob chunk 8316
+const CHUNK_8316 = 0x207c;
